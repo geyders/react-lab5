@@ -1,0 +1,27 @@
+.user-card {
+  border: 2px solid #ccc;
+  border-radius: 15px;
+  padding: 20px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.user-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.user-card li {
+  background-color: #fff;
+  margin: 5px 0;
+  border-radius: 8px;
+  padding: 5px;
+}
